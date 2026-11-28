@@ -1,5 +1,6 @@
 from src.masks import get_mask_card_number, get_mask_account
 
+
 def mask_account_card(card_info: str) -> str:
     """
     Маскирует номер карты или счёта, сохраняя название.
@@ -22,9 +23,4 @@ def mask_account_card(card_info: str) -> str:
     return f"{name} {masked}".strip()
 
 
-
-
-
-
 print(mask_account_card("MasterCard 7158300734726758"))
-
