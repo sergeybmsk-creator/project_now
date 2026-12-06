@@ -1,5 +1,5 @@
 markdown
-# pythonProject1
+# python_now
 
 Учебный проект на Python: маскировка номеров карт и счетов.
 
